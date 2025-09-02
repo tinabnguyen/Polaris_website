@@ -1,0 +1,35 @@
+.portfolio-container {
+  padding: 2rem;
+  text-align: center;
+}
+
+.portfolio-title {
+  font-size: 50px;
+  margin-bottom: 40px;
+  color: #7c3f3b;
+}
+
+.video-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+}
+
+.video-thumb {
+  width: 400px;
+  border-radius: 10px;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.video-thumb:hover {
+  transform: scale(1.03);
+}
+
+@media (max-width: 768px) {
+  .video-thumb {
+    width: 100%;
+  }
+}

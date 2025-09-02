@@ -1,0 +1,78 @@
+.members-page {
+  padding: 60px 40px;
+  background-color: white;
+  font-family: 'Josefin Sans', sans-serif;
+  text-align: center;
+}
+
+.members-page h1 {
+  font-size: 50px;
+  color: #7c3f3b;
+  margin-bottom: 40px;
+}
+
+.member-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+}
+
+.member-card {
+  background-color: white;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease;
+}
+
+.member-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.2);
+}
+
+.member-photo {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 16px;
+}
+
+.member-card h2 {
+  font-size: 20px;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.member-card p {
+  font-size: 14px;
+  margin-bottom: 12px;
+  color: #777;
+}
+
+.member-socials a {
+  margin: 0 8px;
+  font-size: 14px;
+  color: #a0634c;
+  text-decoration: none;
+}
+
+.member-socials a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive Tweaks */
+@media (max-width: 600px) {
+  .members-page {
+    padding: 40px 20px;
+    padding-bottom: 25px;
+  }
+
+  .member-card {
+    padding: 16px;
+  }
+
+  .members-page h1 {
+    font-size: 30px;
+  }
+}

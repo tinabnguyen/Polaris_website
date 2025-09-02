@@ -1,0 +1,110 @@
+/* Reset and navbar */
+
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 48px;
+  position: relative;
+  z-index: 100;
+}
+
+.logo {
+  height: 40px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 36px;
+  align-items: center;
+  list-style: none;
+  
+}
+
+.nav-links a {
+  font-size: 18px;
+  font-family: 'Josefin Sans', sans-serif;
+  text-decoration: none;
+  color: #49403E;
+}
+
+.nav-links a:hover {
+  color: #A85A43;
+}
+
+.contact-btn {
+  background-color: #e8dfd7;
+  padding: 10px 20px;
+  border-radius: 15px;
+  
+}
+
+.hamburger {
+  display: none;
+  font-size: 28px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #49403E;
+}
+
+/* Slide-out mobile menu */
+.mobile-menu {
+  position: fixed;
+  top: 0;
+  right: -100%;
+  width: 70%;
+  height: 100vh;
+  background-color: white;
+  padding: 40px 24px;
+  transition: right 0.3s ease-in-out;
+  box-shadow: -2px 0 6px rgba(0, 0, 0, 0.15);
+  z-index: 200;
+}
+
+.mobile-menu.open {
+  right: 0;
+}
+
+.mobile-menu .close-btn {
+  font-size: 24px;
+  color: #49403E;
+  background: none;
+  border: none;
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  cursor: pointer;
+}
+
+.mobile-menu ul {
+  margin-top: 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  list-style: none;
+}
+
+.mobile-menu a {
+  font-size: 20px;
+  color: #49403E;
+  text-decoration: none;
+}
+
+.mobile-menu a:hover {
+  color: #A85A43;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+
+  .hamburger {
+    display: block;
+  }
+}
