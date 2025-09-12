@@ -5,7 +5,7 @@ export default function Members() {
   const [members, setMembers] = useState([]);
 
   useEffect(() => {
-    fetch('http://postgres-production-53f2.up.railway.app/api/members')
+    fetch('http://https://dance-polaris-backend-production-2394.up.railway.app')
       .then(res => res.json())
       .then(data => setMembers(data))
       .catch(err => console.error(err));
